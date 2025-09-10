@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Prince Kumar — Digital Portfolio</title>
+  <!-- Google fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">Prince<span>K</span></a>
+
+      <nav id="nav" class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hello — I AM <span class="accent">Prince Kumar P</span></h1>
+          <p class="lead">2nd year BCA student at Apollo Arts & Science College, North Chennai. I build clean, responsive websites and JavaScript apps.</p>
+
+          <div class="hero-cta">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn btn-ghost" href="#contact">Hire / Contact</a>
+          </div>
+
+          <ul class="meta">
+            <li><strong>Role:</strong> Frontend Web Developer (student)</li>
+            <li><strong>Location:</strong> North Chennai</li>
+          </ul>
+        </div>
+
+        <div class="hero-photo" aria-hidden="false">
+          <div class="photo-frame">
+            <!-- Replace URL below with your own hosted image if you want -->
+            <img src="https://i.supaimg.com/e6ccd53f-41f9-4457-b3c1-4dc3d8503c6e.webp" alt="Prince Kumar profile photo" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container about">
+      <h2>About</h2>
+      <p>My name is <strong>Prince Kumar P</strong>. I'm studying at Apollo Arts & Science College, North Chennai, currently in my 2nd year of BCA. I enjoy building responsive websites and interactive JavaScript projects that solve real problems.</p>
+
+      <div class="about-grid">
+        <div>
+          <h3>Education</h3>
+          <p>BCA — Apollo Arts & Science College, North Chennai (2nd year)</p>
+        </div>
+        <div>
+          <h3>Interests</h3>
+          <p>Web development, JavaScript, UI/UX, Blogging</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <h4>Project 1 — Responsive Website</h4>
+          <p>A fully responsive website layout using modern CSS and accessibility best practices.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div>
+          <a class="card-link" href="#" aria-label="Open Project 1">Preview →</a>
+        </article>
+
+        <article class="card">
+          <h4>Project 2 — JavaScript Quiz App</h4>
+          <p>An interactive quiz app built with vanilla JavaScript: timer, score, and progress tracking.</p>
+          <div class="tags"><span>JavaScript</span><span>DOM</span></div>
+          <a class="card-link" href="#" aria-label="Open Project 2">Preview →</a>
+        </article>
+
+        <article class="card">
+          <h4>Project 3 — Personal Blog with CMS</h4>
+          <p>A simple blog setup with a small CMS backend for writing posts, plus SEO-friendly templates.</p>
+          <div class="tags"><span>Node</span><span>CMS</span></div>
+          <a class="card-link" href="#" aria-label="Open Project 3">Preview →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container skills">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>HTML & CSS — Responsive design, Flexbox, Grid</li>
+        <li>JavaScript — ES6+, DOM manipulation, fetch API</li>
+        <li>Tools — Git, CodePen, VS Code</li>
+        <li>Design — Basic UI/UX, Figma (concepts)</li>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container contact">
+      <h2>Contact</h2>
+      <p>Want to collaborate or see more? Send a message below.</p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-row">
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+          <input id="email" name="email" type="email" placeholder="Your email" required />
+        </div>
+        <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn">Send Message</button>
+          <span id="form-msg" class="form-msg" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+
+      <div class="social">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Mail">Email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Prince Kumar P — Built with ❤️</p>
+    </div>
+  </footer>
+
+  <!-- Optional: small script is in JS panel -->
+</body>
+</html>
